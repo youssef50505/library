@@ -29,4 +29,4 @@ Open `library-project-docs.html` in a browser, or serve the folder:
 python -m http.server
 ```
 
-MIT licensed; see `LICENSE`.
+MIT licensed, © 2026 Youssef Hassan. See `LICENSE`.
