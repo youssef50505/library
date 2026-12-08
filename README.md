@@ -29,8 +29,6 @@ HTML page.
 
 - `index.html` - the documentation itself, about 2,000 lines of content. It is the landing page, so `/` serves it directly.
 - `library-project-docs.html` - a small redirect to `/`, kept so links to the old path keep working.
-- `index.html` - a one-line redirect to the docs page so the root URL works on static hosts such as
-  Vercel.
 
 This repository holds the documentation page only; the application source is not in it.
 
