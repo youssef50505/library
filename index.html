@@ -580,6 +580,10 @@
 
  .steps li:last-child { border-bottom: none; }
 
+ /* Same default as the grid items: a flex child keeps its min-content
+    width, so one long word pushed the whole page 18px wide on a phone. */
+ .steps li > * { min-width: 0; }
+
  .steps li::before {
  content: counter(step);
  min-width: 32px;
