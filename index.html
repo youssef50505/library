@@ -297,9 +297,17 @@
  position: relative;
  margin: 20px 0;
  direction: ltr;
+ /* A code block must not widen the page: the block keeps the width of the
+    column and a long line scrolls inside pre instead. */
+ min-width: 0;
+ max-width: 100%;
  }
 
  .code-label {
+ max-width: 100%;
+ overflow: hidden;
+ text-overflow: ellipsis;
+ white-space: nowrap;
  background: var(--gold);
  color: var(--ink);
  font-size: 0.68rem;
@@ -627,6 +635,10 @@
  gap: 28px;
  margin-top: 24px;
  }
+
+ /* A grid item's min-width defaults to its min-content size, which let a
+    wide code block stretch the column past the viewport. */
+ .two-col > * { min-width: 0; }
 
  @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
 
