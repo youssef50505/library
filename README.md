@@ -15,6 +15,16 @@ HTML page.
 - The database schema (`authors` and `books`, one-to-many) and a full API reference.
 - How to run the project and the file structure.
 
+## Screenshots
+
+<img src="docs/screenshots/home.png" alt="The documentation site at the top of the page: the hero and the first section" width="860">
+
+*Desktop at 1350px: the hero and the first section.*
+
+<img src="docs/screenshots/mobile.png" alt="The same page on a phone at 390px wide" width="300">
+
+*Phone at 390px: the same layout, with a code block scrolling inside its own box instead of widening the page.*
+
 ## Files
 
 - `index.html` - the documentation itself, about 2,000 lines of content. It is the landing page, so `/` serves it directly.
