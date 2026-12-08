@@ -811,10 +811,10 @@
 <span class="ar-title">نظام إدارة المكتبة</span>
 </h1>
 <p class="hero-desc">
- مشروع متكامل<strong style="color:var(--gold-light)">Full-Stack</strong> لإدارة المكتبات —
+ مشروع متكامل <strong style="color:var(--gold-light)">Full-Stack</strong> لإدارة المكتبات —
  يتيح إضافة الكتب والمؤلفين وتعديلهم وحذفهم بواجهة مستخدم احترافية.
  البنية الخلفية مبنية بـ<strong style="color:var(--gold-light)">Spring Boot</strong>
- ومتصلة بقاعدة بيانات<strong style="color:var(--gold-light)">PostgreSQL</strong>،
+ ومتصلة بقاعدة بيانات <strong style="color:var(--gold-light)">PostgreSQL</strong>،
  والواجهة الأمامية مبنية بـ<strong style="color:var(--gold-light)">Angular 19</strong>.
 </p>
 <div class="hero-badges">
@@ -835,7 +835,7 @@
 </h2>
 
 <p>
- هذا المشروع هو<strong>نظام إدارة مكتبة</strong> يتيح للمستخدمين إدارة بيانات الكتب والمؤلفين عبر واجهة ويب تفاعلية.
+ هذا المشروع هو <strong>نظام إدارة مكتبة</strong> يتيح للمستخدمين إدارة بيانات الكتب والمؤلفين عبر واجهة ويب تفاعلية.
  المشروع مقسّم إلى جزأين رئيسيين:
 </p>
 
@@ -861,7 +861,7 @@
 <h3>Database<span class="ar">قاعدة البيانات</span></h3>
 <p>
  PostgreSQL على المنفذ 5432. جدولان رئيسيان:<code>authors</code>
- و<code>books</code>، تربطهما علاقة One-to-Many.
+ و <code>books</code>، تربطهما علاقة One-to-Many.
 </p>
 </div>
 <div class="card card-gold">
@@ -869,8 +869,8 @@
 <h3>Communication<span class="ar">طريقة التواصل</span></h3>
 <p>
  الـ Frontend يتواصل مع الـ Backend عبر RESTful HTTP API.
- الـ Backend يعمل على المنفذ<code>8080</code>،
- والـ Frontend على المنفذ<code>4200</code>.
+ الـ Backend يعمل على المنفذ <code>8080</code>،
+ والـ Frontend على المنفذ <code>4200</code>.
 </p>
 </div>
 </div>
@@ -885,7 +885,7 @@
 </h2>
 
 <p>
- المشروع يتبع معمارية<strong>Layered Architecture</strong> في الـ Backend،
+ المشروع يتبع معمارية <strong>Layered Architecture</strong> في الـ Backend،
  حيث تمر الطلبات بسلسلة منظّمة من الطبقات، كل طبقة مسؤولة عن مهمة محددة.
 </p>
 
@@ -980,7 +980,7 @@
 <span class="hb-icon"></span>
 <strong>ملاحظة مهمة:</strong> كل طبقة تتكلم فقط مع الطبقة اللي جنبها مباشرة.
  الـ Controller مش بيتكلم مع الـ Repository مباشرة — لازم يعدي على الـ Service أولاً.
- ده اسمه<strong>Separation of Concerns</strong>.
+ ده اسمه <strong>Separation of Concerns</strong>.
 </div>
 </section>
 
@@ -993,8 +993,8 @@
 </h2>
 
 <p>
- الـ Backend مبني على<strong>Spring Boot 4.x</strong> مع<strong>Java 21</strong>.
- بيشغّل على المنفذ<code>8080</code> ويوفر REST API لكل العمليات.
+ الـ Backend مبني على <strong>Spring Boot 4.x</strong> مع <strong>Java 21</strong>.
+ بيشغّل على المنفذ <code>8080</code> ويوفر REST API لكل العمليات.
 </p>
 
 <p>
@@ -1057,8 +1057,8 @@
 
 <p>
  الـ Entities هي كلاسات Java بيمثّل كل منها جدولاً في قاعدة البيانات.
- بنستخدم<strong>JPA annotations</strong> عشان نربطها بالجداول،
- و<strong>Lombok</strong> عشان نوفر كتابة الـ boilerplate code.
+ بنستخدم <strong>JPA annotations</strong> عشان نربطها بالجداول،
+ و <strong>Lombok</strong> عشان نوفر كتابة الـ boilerplate code.
 </p>
 
 <div class="two-col">
@@ -1152,7 +1152,7 @@
 <div class="card card-sky" style="padding:18px">
 <span class="card-icon" style="font-size:1.3rem"></span>
 <h3 style="font-size:0.95rem">التحكم في الشكل</h3>
-<p>ممكن نضيف أو نشيل fields من الـ response. مثلاً بنضيف<code>authorName</code> في الـ BookDTO.</p>
+<p>ممكن نضيف أو نشيل fields من الـ response. مثلاً بنضيف <code>authorName</code> في الـ BookDTO.</p>
 </div>
 <div class="card card-rust" style="padding:18px">
 <span class="card-icon" style="font-size:1.3rem"></span>
@@ -1208,7 +1208,7 @@
 
 <p>
  الـ Repository هو الطبقة اللي بتتكلم مع قاعدة البيانات مباشرة.
- بنستخدم<strong>Spring Data JPA</strong> اللي بيوفّر methods جاهزة زي
+ بنستخدم <strong>Spring Data JPA</strong> اللي بيوفّر methods جاهزة زي
 <code>findAll()</code>،<code>findById()</code>،<code>save()</code>،<code>deleteById()</code>
  من غير ما نكتب SQL.
 </p>
@@ -1252,7 +1252,7 @@
 <strong>الـ Method Naming Magic:</strong>
  Spring Data JPA بتفهم الـ method name وتعمل الـ SQL لوحدها.
 <code>findByAuthorId</code> =<code>SELECT * FROM books WHERE author_id = ?</code>.
- و<code>existsByIsbn</code> =<code>SELECT COUNT(*) > 0 FROM books WHERE isbn = ?</code>.
+ و <code>existsByIsbn</code> =<code>SELECT COUNT(*) > 0 FROM books WHERE isbn = ?</code>.
 </div>
 </section>
 
@@ -1265,7 +1265,7 @@
 </h2>
 
 <p>
- الـ Service هي أهم طبقة في التطبيق. هنا بيتنفّذ<strong>منطق الأعمال</strong> (Business Logic).
+ الـ Service هي أهم طبقة في التطبيق. هنا بيتنفّذ <strong>منطق الأعمال</strong> (Business Logic).
  بيأخذ من الـ Controller، يتحقق من البيانات، يتعامل مع الـ Repository، ويرجع نتيجة.
 </p>
 
@@ -1353,7 +1353,7 @@
 <div class="highlight-box hb-warn">
 <span class="hb-icon"></span>
 <strong>@Transactional(readOnly = true):</strong>
- الـ methods اللي بس بتقرأ (مش بتكتب) لازم تستخدم<code>readOnly = true</code>.
+ الـ methods اللي بس بتقرأ (مش بتكتب) لازم تستخدم <code>readOnly = true</code>.
  ده بيحسّن الـ performance لأن Hibernate مش بيتتبع التغييرات.
 </div>
 </section>
@@ -1434,7 +1434,7 @@
 </h2>
 
 <p>
- بدل ما كل Controller يعالج الأخطاء لوحده، بنستخدم<strong>@ControllerAdvice</strong>
+ بدل ما كل Controller يعالج الأخطاء لوحده، بنستخدم <strong>@ControllerAdvice</strong>
  عشان يكون في مكان واحد بيعالج كل الأخطاء في التطبيق.
 </p>
 
@@ -1542,8 +1542,8 @@
 </h2>
 
 <p>
- الـ Frontend مبني بـ<strong>Angular 19</strong> مع<strong>Standalone Components</strong>
- (مفيش NgModules). بيتكلم مع الـ Backend عبر<code>HttpClient</code>.
+ الـ Frontend مبني بـ<strong>Angular 19</strong> مع <strong>Standalone Components</strong>
+ (مفيش NgModules). بيتكلم مع الـ Backend عبر <code>HttpClient</code>.
 </p>
 
 <div class="layer-flow" style="direction:ltr">
@@ -1649,7 +1649,7 @@
 
 <p>
  الـ Angular Services هي classes بتتعامل مع الـ HTTP requests.
- بنستخدم<code>HttpClient</code> اللي بيرجع<strong>Observable</strong>
+ بنستخدم <code>HttpClient</code> اللي بيرجع <strong>Observable</strong>
  — ده زي الـ Promise بس أقوى منه (ممكن تعمله cancel، وبيدعم streams).
 </p>
 
@@ -1728,7 +1728,7 @@
 <span class="card-icon"></span>
 <h3>DashboardComponent<span class="ar">الصفحة الرئيسية</span></h3>
 <p>
- بيجيب عدد الكتب والمؤلفين باستخدام<code>forkJoin</code>
+ بيجيب عدد الكتب والمؤلفين باستخدام <code>forkJoin</code>
  عشان يعمل الـ requests في نفس الوقت (parallel)، ويعرض آخر 5 كتب و5 مؤلفين.
 </p>
 </div>
@@ -1820,7 +1820,7 @@
 </h2>
 
 <p>
- التطبيق بيستخدم<strong>Lazy Loading</strong> يعني كل component بيتحمّل بس لما
+ التطبيق بيستخدم <strong>Lazy Loading</strong> يعني كل component بيتحمّل بس لما
  المستخدم يروح الصفحة دي. ده بيسرّع أول تحميل للتطبيق.
 </p>
 
@@ -1864,8 +1864,8 @@
 </h2>
 
 <p>
- قاعدة البيانات بتتكون من جدولين:<strong>authors</strong> و<strong>books</strong>.
- العلاقة بينهم هي<strong>One-to-Many</strong>: مؤلف واحد ممكن يكتب كتب كتير،
+ قاعدة البيانات بتتكون من جدولين:<strong>authors</strong> و <strong>books</strong>.
+ العلاقة بينهم هي <strong>One-to-Many</strong>: مؤلف واحد ممكن يكتب كتب كتير،
  لكن كل كتاب ليه مؤلف واحد بس.
 </p>
 
@@ -1936,7 +1936,7 @@
 <span class="hb-icon"></span>
 <strong>CascadeType.ALL:</strong>
  لو حذفت مؤلف، هيتحذف كل كتبه تلقائياً!
- ده بسبب<code>cascade = CascadeType.ALL</code> في الـ Author entity.
+ ده بسبب <code>cascade = CascadeType.ALL</code> في الـ Author entity.
  تأكد إنك ما تحذفش مؤلف وأنت مش عارف إن ليه كتب.
 </div>
 </section>
@@ -1949,7 +1949,7 @@
 <span class="en">Complete REST API Reference</span>
 </h2>
 
-<p>كل الـ endpoints المتاحة في الـ Backend. الـ base URL هو<code>http://localhost:8080</code></p>
+<p>كل الـ endpoints المتاحة في الـ Backend. الـ base URL هو <code>http://localhost:8080</code></p>
 
 <h3 style="font-family:'Crimson Pro',serif;font-size:1.25rem;margin:24px 0 12px;color:var(--jade)">
  Authors API —<span dir="ltr" style="font-family:'JetBrains Mono',monospace;font-size:0.9rem">/api/authors</span>
@@ -2110,7 +2110,7 @@
 </li>
 <li>
 <strong>اضبط الـ application.properties</strong>
-<p>تأكد إن الـ username والـ password صح في ملف<code>application.properties</code>.</p>
+<p>تأكد إن الـ username والـ password صح في ملف <code>application.properties</code>.</p>
 </li>
 <li>
 <strong>شغّل الـ Backend</strong>
@@ -2123,7 +2123,7 @@
 </li>
 <li>
 <strong>تأكد إنه شغّال</strong>
-<p>افتح المتصفح على<code>http://localhost:8080/api/authors</code> — المفروض ترجع<code>[]</code></p>
+<p>افتح المتصفح على <code>http://localhost:8080/api/authors</code> — المفروض ترجع <code>[]</code></p>
 </li>
 </ol>
 </div>
@@ -2156,13 +2156,13 @@ npm start</pre>
 </li>
 <li>
 <strong>افتح في المتصفح</strong>
-<p>روح على<code>http://localhost:4200</code> وهتلاقي الـ Dashboard.</p>
+<p>روح على <code>http://localhost:4200</code> وهتلاقي الـ Dashboard.</p>
 </li>
 </ol>
 
 <div class="highlight-box hb-warn" style="margin-top:16px">
 <span class="hb-icon"></span>
-<strong>مهم:</strong> الـ Backend لازم يكون شغّال<strong>أول</strong> قبل ما تفتح الـ Frontend،
+<strong>مهم:</strong> الـ Backend لازم يكون شغّال <strong>أول</strong> قبل ما تفتح الـ Frontend،
  وإلا الـ Dashboard هيطلع خطأ.
 </div>
 </div>
@@ -2247,7 +2247,7 @@ npm start</pre>
 <!-- ==================== FOOTER ==================== -->
 <footer class="footer">
 <p>
- توثيق مشروع<strong>Library Management System</strong> — Spring Boot + Angular
+ توثيق مشروع <strong>Library Management System</strong> — Spring Boot + Angular
 </p>
 <p style="margin-top:8px;font-size:0.78rem;opacity:0.5">
  Java 21 · Spring Boot · Spring Data JPA · PostgreSQL · Angular 19 · TypeScript · Lombok · Bootstrap
